@@ -13,7 +13,29 @@ To talk to the different clients, the WebApp exposes a common interface which ne
 
 <img width="1057" height="501" alt="image" src="https://github.com/user-attachments/assets/bf1739e1-bb48-4e03-9095-95cf21c3ee27" />
 
+# Directory Structure
+```
+├── app/
+├── browser-extension/
+├── common/
+├── shared/
+└── ee/
+```
 
+## `app`
+Contains the React WebApp Dashboard code
+
+## `browser-extension`
+Contains the Browser Extension code for all browsers (Chrome, Edge, Safari)
+
+## `common` (Under deprecation)
+Contains the common code which needs to be shared between different modules
+
+## `shared`
+Contains the common code/type/utils which needs to be shared between different modules
+
+## ee
+Enterprise Edition features for Requestly
 
 
 
