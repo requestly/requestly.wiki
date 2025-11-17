@@ -31,3 +31,10 @@ Source: https://github.com/requestly/requestly/tree/master/app
   - views
 ```
 
+# Design System
+> https://github.com/requestly/requestly/blob/master/app/src/lib/design-system-v2/README.md
+
+- Color Tokens
+- Spacing Tokens
+- Typography Tokens
+- Atomic Components
