@@ -1,6 +1,5 @@
-# Overview
 # Extension
-
+Extension used combination of [Chrome DNR API](https://developer.chrome.com/docs/extensions/reference/api/declarativeNetRequest) and custom code to provide the interception and mocking capabilities
 
 # Desktop App
 ## [requestly-proxy](https://github.com/requestly/requestly-proxy)
